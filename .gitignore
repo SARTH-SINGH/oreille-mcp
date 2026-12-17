@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+cache/
+sorties/
+*.wav
+*.webm
+*.m4a
+*.png
+!docs/*.png
+err*.log
+
+# old local prototype, not published
+/oreille.py
+/LISEZMOI.md

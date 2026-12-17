@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "oreille-mcp"
+version = "0.1.0"
+description = "Give AI assistants ears on low-end PCs: a local MCP server that turns audio into a timed transcript, voice measures, sound tags and a spectrogram. CPU only, no PyTorch, no API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["mcp", "audio", "speech", "whisper", "claude", "llm", "transcription", "spectrogram"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "mcp>=2.0,<3",
+    "faster-whisper>=1.1",
+    "yt-dlp>=2025.1.1",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "onnxruntime>=1.17",
+    "huggingface-hub>=0.20",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+oreille-mcp = "oreille_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/Ryman13005/oreille-mcp"
+Issues = "https://github.com/Ryman13005/oreille-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oreille_mcp"]
