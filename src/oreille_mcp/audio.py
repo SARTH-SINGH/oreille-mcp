@@ -379,7 +379,8 @@ def spectrogram(wav: Path, start: float = 0, name: str = "") -> Path:
                              x_coords=start + librosa.frames_to_time(np.arange(S.shape[1]), sr=SR))
     a2.plot(start + t_f0, f0, color="cyan", lw=1.2, label="voice pitch (Hz)")
     a2.legend(loc="upper right")
-    a2.set_xlabel("time in source (s)")
+    a2.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda x, _: f"{int(x // 60)}:{int(x % 60):02d}"))
+    a2.set_xlabel("time in source (m:ss)")
     fig.tight_layout()
     out = home() / "images" / f"{wav.stem}.png"
     fig.savefig(out, dpi=80)
