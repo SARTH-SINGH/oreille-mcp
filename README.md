@@ -8,7 +8,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![MCP server](https://img.shields.io/badge/MCP-server-8A2BE2.svg)](https://modelcontextprotocol.io)
 [![No GPU](https://img.shields.io/badge/GPU-not%20needed-success.svg)](#built-for-low-end-pcs)
-[![tests](https://github.com/Ryman13005/oreille-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/Ryman13005/oreille-mcp/actions/workflows/tests.yml)
+[![tests](https://github.com/ryman-dev/oreille-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ryman-dev/oreille-mcp/actions/workflows/tests.yml)
 
 </div>
 
@@ -30,7 +30,7 @@ It runs **100% locally, on CPU, with no API key**, and it was built and tested o
 You need Python 3.10+ and [ffmpeg](https://ffmpeg.org/download.html).
 
 ```bash
-pip install git+https://github.com/Ryman13005/oreille-mcp
+pip install git+https://github.com/ryman-dev/oreille-mcp
 claude mcp add --scope user oreille -- oreille-mcp
 ```
 
